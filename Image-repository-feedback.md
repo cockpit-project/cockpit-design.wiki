@@ -16,3 +16,4 @@ Ideas for improvements
  * Better identification of a remote image to make sure you're pulling the right thing
  * Better layer hirearchy
  * Some way to see what files are in an image. Maybe get a shell
+ * Something to make sure the version matches

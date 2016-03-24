@@ -7,7 +7,7 @@ Ideas for improvements
  * Sync up with Sam on launching an image play around with something
  * Visually bump up the tag text size
  * Image history
- * List the size of the image layer
+ * List the size of the image layer. There is a Max limit of 2GB
  * List image size which is in the JSON API
  * Date of creation and Total Size are important
  * Show the short SHA
